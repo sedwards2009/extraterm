@@ -5,6 +5,7 @@
  */
 import easta from "easta";
 import * as emoji_table from "./emoji_table.js";
+import * as mn_table from "./mn_table.js";
 
 function newUint32Array(length: number): Uint32Array {
   return new Uint32Array(Math.max(length, 0));
@@ -101,6 +102,19 @@ export function isWide(codePoint: number): boolean {
     default:
       return false;
   }
+}
+
+/**
+ * Returns true if the given code point is a Mn (nonspacing mark) character.
+ * These are combining marks such as diacritics. They have no cell width
+ * of their own and combine with the preceding base character.
+ */
+export function isMn(codePoint: number): boolean {
+  if (codePoint < mn_table.mnRanges[0]) {
+    return false;
+  }
+
+  return searchEmojiRanges(mn_table.mnRanges, codePoint, 0, mn_table.mnRanges.length / 2);
 }
 
 /**

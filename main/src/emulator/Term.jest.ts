@@ -161,6 +161,27 @@ test(`16bit code points`, done => {
   testSurrogateHandling();
 });
 
+describe.each([
+  ["single combining mark", 'a\u0301', 'a'],           // 'a' + U+0301 COMBINING ACUTE ACCENT.
+  ["multiple combining marks", 'b\u0302c\u0360', 'bc'], // Marks on the first and last characters.
+])("combining marks are ignored", (name: string, text: string, expectedText: string) => {
+
+  test(`Combining marks do not occupy cells: ${name}`, done => {
+    async function testCombiningMarks(): Promise<void> {
+      const emulator = new TextEmulator({platform: <Platform> process.platform, rows: 10, columns: 20,
+        performanceNowFunc: () => performance.now()});
+
+      // Nonspacing combining marks (Mn category) modify the preceding base
+      // character. They must not occupy cells of their own.
+      emulator.write(text);
+      await waitOnEmulator(emulator);
+
+      expect(emulator.getLineText(0).trim()).toBe(expectedText);
+    }
+    testCombiningMarks().then(() => done()).catch(done);
+  });
+});
+
 test("Move rows above cursor to scrollback", done => {
   async function testMoveRowsAboveCursorToScrollback(): Promise<void> {
     const emulator = new TextEmulator({platform: <Platform> process.platform, rows: 10, columns: 20,

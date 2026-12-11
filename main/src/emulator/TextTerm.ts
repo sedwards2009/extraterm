@@ -51,7 +51,7 @@ import {
 
 import { Event, EventEmitter } from "extraterm-event-emitter";
 import { log, Logger, getLogger } from "extraterm-logging";
-import { isWide } from "extraterm-unicode-utilities";
+import { isWide, isMn } from "extraterm-unicode-utilities";
 
 import {
   Cell,
@@ -1120,7 +1120,9 @@ export class TextEmulator implements TextEmulatorApi {
 
       switch (this.#state) {
         case ParserState.NORMAL:
-          if (codePoint >= CODEPOINT_SP && (codePoint < CODEPOINT_VARIATION_1 || codePoint > CODEPOINT_VARIATION_16)) {
+          // Nonspacing combining marks (Mn category) do not occupy cells of
+          // their own; they modify the preceding base character. Ignore them.
+          if (codePoint >= CODEPOINT_SP && (codePoint < CODEPOINT_VARIATION_1 || codePoint > CODEPOINT_VARIATION_16) && !isMn(codePoint)) {
             if (this.#charset && this.#charset.has(codePoint)) {
               codePoint = this.#charset.get(codePoint);
             }

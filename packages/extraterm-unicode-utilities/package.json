@@ -23,9 +23,10 @@
     "typescript": "5.2.2"
   },
   "scripts": {
-    "build": "yarn run build:emoji-table && yarn run build-fast && yarn run lint",
+    "build": "yarn run build:emoji-table && yarn run build:mn-table && yarn run build-fast && yarn run lint",
     "build-fast": "tsc",
     "build:emoji-table": "node build_scripts/convert_emoji_table.js > src/emoji_table.ts",
+    "build:mn-table": "node build_scripts/convert_mn_table.js > src/mn_table.ts",
     "clean": "shx rm -rf dist",
     "dump-test-file": "yarn run build && node dist/DumpEmojiTestFile.js > emoji_test.txt",
     "lint": "eslint \"src/**/*.ts\"",
