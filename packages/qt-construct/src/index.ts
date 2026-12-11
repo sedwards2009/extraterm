@@ -13,7 +13,7 @@ export { ScrollArea, ScrollAreaOptions } from "./ScrollArea.js";
 export { Widget, WidgetOptions } from "./Widget.js";
 export { ListWidget, ListWidgetOptions } from "./ListWidget.js";
 export { ListWidgetItem, ListWidgetItemOptions } from "./ListWidgetItem.js";
-export { BoxLayout, BoxLayoutOptions } from "./BoxLayout.js";
+export { BoxLayout, BoxLayoutOptions, BoxLayoutItem } from "./BoxLayout.js";
 export { StackedWidget, StackedWidgetOptions } from "./StackedWidget.js";
 export { PushButton, PushButtonOptions} from "./PushButton.js";
 export { LineEdit, LineEditOptions } from "./LineEdit.js";

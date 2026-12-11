@@ -1760,7 +1760,10 @@ export class Terminal implements Tab, Disposable {
   #appendExtensionBlock(newExtensionBlock: Block): BlockFrame {
     let decoratedFrame: DecoratedFrame = null;
     const appendExtensionBlock = () => {
-      decoratedFrame = new DecoratedFrame(this.#uiStyle, this.#nextTag());
+      // Blocks added through Terminal.appendBlock() are not intended to be
+      // retrievable by frame ID, so they use the -1 "no tag" sentinel like
+      // SpacerFrame does.
+      decoratedFrame = new DecoratedFrame(this.#uiStyle, -1);
       decoratedFrame.setBlock(newExtensionBlock);
       this.appendBlockFrame(decoratedFrame);
     };
@@ -1797,6 +1800,12 @@ export class Terminal implements Tab, Disposable {
   }
 
   getFrameContents(frameId: number): BulkFile {
+    // Tags of 0 or less are sentinels ("no tag" / not retrievable), so frames
+    // that carry them must never be found by frame ID.
+    if (frameId <= 0) {
+      return null;
+    }
+
     for (const bf of this.#blockFrames) {
       if (bf.frame.getTag() === frameId) {
         if (bf.frame.getBlock() == null) {

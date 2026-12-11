@@ -7,7 +7,7 @@ import { Event, EventEmitter } from "extraterm-event-emitter";
 import { AlignmentFlag, Direction, QLabel, QPushButton, QResizeEvent, QSizePolicyPolicy,
   QWidget } from "@nodegui/nodegui";
 import { Disposable, BlockMetadata, BlockPosture } from "@extraterm/extraterm-extension-api";
-import { BoxLayout, Label, repolish, setCssClasses, Widget } from "qt-construct";
+import { BoxLayout, BoxLayoutItem, Label, repolish, setCssClasses, Widget } from "qt-construct";
 import { getLogger, log, Logger } from "extraterm-logging";
 import { Block } from "./Block.js";
 import { BlockFrame } from "./BlockFrame.js";
@@ -23,6 +23,8 @@ const POSTURE_MAPPING = {
   [BlockPosture.SUCCESS]: "posture-success"
 };
 
+const NO_TAG = -1;
+
 
 /**
  * A frame around a Block.
@@ -34,7 +36,7 @@ const POSTURE_MAPPING = {
 export class DecoratedFrame implements BlockFrame {
   private _log: Logger = null;
   #uiStyle: UiStyle = null;
-  #tag = -1;
+  #tag = NO_TAG;
   #isMinimized = false;
 
   #block: Block = null;
@@ -175,72 +177,80 @@ export class DecoratedFrame implements BlockFrame {
   }
 
   #createHeader(): QWidget {
+    const children: BoxLayoutItem[] = [
+      {
+        widget: this.#iconText = Label({cssClass: ["icon", "small"], text: ""}),
+        stretch: 0
+      },
+      {
+        widget: this.#titleLabel = Label({cssClass: "command-line", text: "command-line"}),
+        stretch: 1,
+        alignment: AlignmentFlag.AlignLeft
+      }
+    ];
+
+    if (this.#tag !== NO_TAG) {
+      children.push({
+        widget: Label({cssClass: ["small"], text: `${createHtmlIcon("fa-tag")} ${this.#tag} `}),
+        stretch: 0
+      });
+    }
+
+    children.push(
+      {
+        widget: this.#minimizeButton = HoverPushButton({
+          cssClass: "small",
+          iconPair: this.#uiStyle.getToolbarButtonIconPair("fa-window-minimize"),
+          onClicked: () => {
+            this.#onMinimizeClicked();
+          },
+          toolTip: "Collapse"
+        }),
+        stretch: 0
+      },
+      {
+        widget: this.#maximizeButton = HoverPushButton({
+          cssClass: "small",
+          iconPair: this.#uiStyle.getToolbarButtonIconPair("fa-window-maximize"),
+          onClicked: () => {
+            this.#onMaximizeClicked();
+          },
+          visible: false,
+          toolTip: "Expand",
+        }),
+        stretch: 0
+      },
+      {
+        widget: this.#popOutButton = HoverPushButton({
+          cssClass: "small",
+          iconPair: this.#uiStyle.getToolbarButtonIconPair("fa-external-link-square-alt"),
+          onClicked: () => {
+            this.#onPopOutClickedEventEmitter.fire(this);
+          },
+          toolTip: "Pop out",
+        }),
+        stretch: 0
+      },
+      {
+        widget: this.#closeButton = HoverPushButton({
+          cssClass: "small",
+          iconPair: this.#uiStyle.getToolbarButtonIconPair("fa-times-circle"),
+          onClicked: () => {
+            this.#onCloseClickedEventEmitter.fire(this);
+          },
+          toolTip: "Delete",
+        }),
+        stretch: 0
+      }
+    );
+
     return Widget({
       objectName: "DecoratedFrame-header",
       cssClass: "decorated-frame-header",
       layout: BoxLayout({
         direction: Direction.LeftToRight,
         contentsMargins: [0, 0, 0, 1],
-        children: [
-          {
-            widget: this.#iconText = Label({cssClass: ["icon", "small"], text: ""}),
-            stretch: 0
-          },
-          {
-            widget: this.#titleLabel = Label({cssClass: "command-line", text: "command-line"}),
-            stretch: 1,
-            alignment: AlignmentFlag.AlignLeft
-          },
-          {
-            widget: Label({cssClass: ["small"], text: `${createHtmlIcon("fa-tag")} ${this.#tag} `}),
-            stretch: 0
-          },
-          {
-            widget: this.#minimizeButton = HoverPushButton({
-              cssClass: "small",
-              iconPair: this.#uiStyle.getToolbarButtonIconPair("fa-window-minimize"),
-              onClicked: () => {
-                this.#onMinimizeClicked();
-              },
-              toolTip: "Collapse"
-            }),
-            stretch: 0
-          },
-          {
-            widget: this.#maximizeButton = HoverPushButton({
-              cssClass: "small",
-              iconPair: this.#uiStyle.getToolbarButtonIconPair("fa-window-maximize"),
-              onClicked: () => {
-                this.#onMaximizeClicked();
-              },
-              visible: false,
-              toolTip: "Expand",
-            }),
-            stretch: 0
-          },
-          {
-            widget: this.#popOutButton = HoverPushButton({
-              cssClass: "small",
-              iconPair: this.#uiStyle.getToolbarButtonIconPair("fa-external-link-square-alt"),
-              onClicked: () => {
-                this.#onPopOutClickedEventEmitter.fire(this);
-              },
-              toolTip: "Pop out",
-            }),
-            stretch: 0
-          },
-          {
-            widget: this.#closeButton = HoverPushButton({
-              cssClass: "small",
-              iconPair: this.#uiStyle.getToolbarButtonIconPair("fa-times-circle"),
-              onClicked: () => {
-                this.#onCloseClickedEventEmitter.fire(this);
-              },
-              toolTip: "Delete",
-            }),
-            stretch: 0
-          }
-        ]
+        children
       })
     });
   }
