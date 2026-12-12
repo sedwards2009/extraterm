@@ -5,7 +5,9 @@
  */
 import { findAllURLs } from "./UrlRegex.js";
 
-const TEST_ITEMS = [
+type TestItem = [string, string, number];
+
+const TEST_ITEMS: TestItem[] = [
   ["http://extraterm.org", "http://extraterm.org", 0],
   ["Go visit http://extraterm.org . It is great.", "http://extraterm.org", 9],
   ["Go visit http://extraterm.org/faq.html . It is great.", "http://extraterm.org/faq.html", 9],

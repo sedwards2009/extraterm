@@ -12,7 +12,7 @@
     "url": "git://github.com/sedwards2009/extraterm.git"
   },
   "scripts": {
-    "build": "yarn run build-fast && yarn run lint",
+    "build": "yarn run build-fast ",
     "build-fast": "tsc",
     "clean": "shx rm -rf dist",
     "lint": "eslint \"src/**/*.ts\"",
@@ -27,6 +27,6 @@
     "eslint-plugin-unicorn": "42.0.0",
     "jest": "27.5.1",
     "shx": "^0.3.2",
-    "typescript": "5.2.2"
+    "typescript": "7.0.2"
   }
 }

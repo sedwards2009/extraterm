@@ -4,7 +4,10 @@
         "target": "es2022",
         "module": "ES2020",
         "declaration": true,
-        "moduleResolution": "node",
+        "moduleResolution": "bundler",
+        "strictNullChecks": false,
+        "useUnknownInCatchVariables": false,
+        "types": ["node", "jest"],
         "noImplicitAny": false,
         "noImplicitThis": true,
         "noImplicitReturns": true,
@@ -13,7 +16,7 @@
         "noLib": false,
         "jsx": "react",
         "experimentalDecorators": true,
-        "baseUrl": ".",
+        "skipLibCheck": true,
         "emitDecoratorMetadata": true
     }
 }

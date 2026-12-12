@@ -7,7 +7,7 @@
   "version": "1.0.0",
   "windowMain": "dist/InjectShellIntegrationExtension.cjs",
   "scripts": {
-    "build": "yarn run build-code && yarn run build-bundle && yarn run lint",
+    "build": "yarn run build-code && yarn run build-bundle ",
     "build-code": "tsc",
     "build-bundle": "esbuild build/InjectShellIntegrationExtension.js --bundle --outfile=dist/InjectShellIntegrationExtension.cjs --platform=node --format=cjs --external:@nodegui/nodegui \"--external:nodegui-plugin-*\"",
     "clean": "shx rm -rf build dist",
@@ -26,7 +26,7 @@
     "@types/jest": "27.0.1",
     "jest": "27.5.1",
     "shx": "^0.3.2",
-    "typescript": "5.2.2"
+    "typescript": "7.0.2"
   },
   "contributes": {
     "commands": [

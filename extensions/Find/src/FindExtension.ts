@@ -30,9 +30,9 @@ export function activate(_context: ExtensionContext): any {
   context = _context;
   log = context.logger;
 
-  context.commands.registerCommand("find:find", commandFind.bind(null, context));
-  context.commands.registerCommand("find:findNext", commandFindNext.bind(null, context));
-  context.commands.registerCommand("find:findPrevious", commandFindPrevious.bind(null, context));
+  context.commands.registerCommand("find:find", async () => { commandFind(context); });
+  context.commands.registerCommand("find:findNext", async () => { commandFindNext(context); });
+  context.commands.registerCommand("find:findPrevious", async () => { commandFindPrevious(context); });
 
   for (const terminal of context.terminals.terminals) {
     terminalToFindExtensionMap.set(terminal, new FindExtension(terminal));

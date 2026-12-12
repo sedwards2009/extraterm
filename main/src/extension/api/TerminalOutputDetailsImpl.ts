@@ -10,7 +10,7 @@ import { ExtensionMetadata } from "../ExtensionMetadata.js";
 import { LineImpl } from "term-api-lineimpl";
 import { BlockFrame } from "../../terminal/BlockFrame.js";
 import { QPoint, QWidget } from "@nodegui/nodegui";
-import { isDisposable } from "main/src/utils/DisposableUtils.js";
+import { isDisposable } from "../../utils/DisposableUtils.js";
 
 
 export class TerminalOutputDetailsImpl implements ExtensionApi.TerminalOutputDetails, ExtensionApi.Disposable {

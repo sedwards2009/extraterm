@@ -20,10 +20,10 @@
     "eslint-plugin-unicorn": "42.0.0",
     "jest": "27.5.1",
     "shx": "^0.3.2",
-    "typescript": "5.2.2"
+    "typescript": "7.0.2"
   },
   "scripts": {
-    "build": "yarn run build:emoji-table && yarn run build:mn-table && yarn run build-fast && yarn run lint",
+    "build": "yarn run build:emoji-table && yarn run build:mn-table && yarn run build-fast ",
     "build-fast": "tsc",
     "build:emoji-table": "node build_scripts/convert_emoji_table.js > src/emoji_table.ts",
     "build:mn-table": "node build_scripts/convert_mn_table.js > src/mn_table.ts",

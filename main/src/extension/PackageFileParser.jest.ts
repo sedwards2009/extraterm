@@ -121,9 +121,9 @@ test("platform", () => {
 });
 
 const extensionsPath = path.join(__filename, "..", "..", "..", "..", "extensions");
-describe.each(
-  sh.ls(extensionsPath)
-)("Parse extensions package.json files", (input) => {
+const cases: string[] = sh.ls(extensionsPath);
+
+describe.each(cases)("Parse extensions package.json files", (input) => {
 
   test(`parse "${input}"`, () => {
     const packageJsonString = fs.readFileSync(path.join(extensionsPath, input, "package.json"), "utf8");

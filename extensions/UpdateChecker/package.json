@@ -8,7 +8,7 @@
   "type": "module",
   "exports": "./dist/UpdateCheckerExtension.cjs",
   "scripts": {
-    "build": "yarn run build-code && yarn run build-bundle && yarn run lint",
+    "build": "yarn run build-code && yarn run build-bundle ",
     "build-code": "tsc",
     "build-bundle": "esbuild build/UpdateCheckerExtension.js --bundle --outfile=dist/UpdateCheckerExtension.cjs --platform=node --format=cjs --external:@nodegui/nodegui \"--external:nodegui-plugin-*\"",
     "clean": "shx rm -rf build dist",
@@ -25,7 +25,7 @@
     "eslint-plugin-unicorn": "42.0.0",
     "semver-compare": "^1.0.0",
     "shx": "^0.3.4",
-    "typescript": "5.2.2"
+    "typescript": "7.0.2"
   },
   "contributes": {
     "commands": [

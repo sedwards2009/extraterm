@@ -15,8 +15,8 @@ import { LineImpl } from "term-api-lineimpl";
 import { Terminal, EXTRATERM_COOKIE_ENV } from "../../terminal/Terminal.js";
 import { InternalExtensionContext } from "../../InternalTypes.js";
 import { BorderDirection, ExtensionMetadata, ExtensionTerminalBorderContribution } from "../ExtensionMetadata.js";
-import { Layer } from "packages/term-api/dist/TermApi.js";
-import { isDisposable } from "main/src/utils/DisposableUtils.js";
+import { Layer } from "term-api";
+import { isDisposable } from "../../utils/DisposableUtils.js";
 import { ErrorTolerantEventEmitter } from "../ErrorTolerantEventEmitter.js";
 
 // import { ExtensionTerminalBorderContribution } from "../ExtensionMetadata";

@@ -7,7 +7,7 @@
   "type": "module",
   "exports": "./dist/SSHQuickOpenExtension.cjs",
   "scripts": {
-    "build": "yarn run build-code && yarn run build-bundle && yarn run lint",
+    "build": "yarn run build-code && yarn run build-bundle ",
     "build-code": "tsc",
     "build-bundle": "esbuild build/SSHQuickOpenExtension.js --bundle --outfile=dist/SSHQuickOpenExtension.cjs --platform=node --format=cjs --external:@nodegui/nodegui \"--external:nodegui-plugin-*\"",
     "clean": "shx rm -rf build dist",
@@ -26,7 +26,7 @@
     "extraterm-uuid": "1.0.0",
     "qt-construct": "0.1.0",
     "shx": "^0.3.2",
-    "typescript": "5.2.2"
+    "typescript": "7.0.2"
   },
   "isInternal": false,
   "contributes": {

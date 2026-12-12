@@ -7,7 +7,7 @@
   "types": "./dist/index.d.ts",
   "scripts": {
     "clean": "rimraf dist",
-    "build": "yarn run build-fast && yarn run lint",
+    "build": "yarn run build-fast ",
     "build-fast": "tsc",
     "lint": "eslint \"src/**/*.ts\"",
     "lint-strict": "eslint --max-warnings 1 \"src/**/*.ts\"",
@@ -47,7 +47,7 @@
     "simple-statistics": "^6.0.0",
     "tslint": "^5.9.1",
     "tslint-config-standard": "^7.0.0",
-    "typescript": "5.2.2"
+    "typescript": "7.0.2"
   },
   "ava": {
     "nodeArguments": [

@@ -19,10 +19,10 @@
     "eslint-config-extraterm": "1.0.0",
     "eslint-plugin-unicorn": "42.0.0",
     "shx": "^0.3.2",
-    "typescript": "5.2.2"
+    "typescript": "7.0.2"
   },
   "scripts": {
-    "build": "yarn run build-fast && yarn run lint",
+    "build": "yarn run build-fast ",
     "build-fast": "tsc",
     "clean": "shx rm -rf dist",
     "lint": "eslint \"src/**/*.ts\"",

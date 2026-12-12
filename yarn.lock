@@ -453,7 +453,7 @@ __metadata:
     extraterm-event-emitter: 1.0.0
     shx: ^0.3.2
     typedoc: ^0.22.3
-    typescript: 5.2.2
+    typescript: 7.0.2
   peerDependencies:
     "@nodegui/nodegui": 0.74.0
   languageName: unknown
@@ -1136,6 +1136,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@types/shelljs@npm:0.10.1":
+  version: 0.10.1
+  resolution: "@types/shelljs@npm:0.10.1"
+  dependencies:
+    "@types/node": "*"
+    fast-glob: ^3.3.2
+  checksum: debcfaaeeb812eea78d127daa91869aaa710981836017c6c9d62c7b5f8eaf82fb8cd365cfb58351da9b8481e5326054ba2b8cd1cba758fb2707a9551ec3f51f7
+  languageName: node
+  linkType: hard
+
 "@types/source-map-support@npm:0.2.28":
   version: 0.2.28
   resolution: "@types/source-map-support@npm:0.2.28"
@@ -1254,6 +1264,146 @@ __metadata:
     "@typescript-eslint/types": 6.21.0
     eslint-visitor-keys: ^3.4.1
   checksum: 67c7e6003d5af042d8703d11538fca9d76899f0119130b373402819ae43f0bc90d18656aa7add25a24427ccf1a0efd0804157ba83b0d4e145f06107d7d1b7433
+  languageName: node
+  linkType: hard
+
+"@typescript/typescript-aix-ppc64@npm:7.0.2":
+  version: 7.0.2
+  resolution: "@typescript/typescript-aix-ppc64@npm:7.0.2"
+  conditions: os=aix & cpu=ppc64
+  languageName: node
+  linkType: hard
+
+"@typescript/typescript-darwin-arm64@npm:7.0.2":
+  version: 7.0.2
+  resolution: "@typescript/typescript-darwin-arm64@npm:7.0.2"
+  conditions: os=darwin & cpu=arm64
+  languageName: node
+  linkType: hard
+
+"@typescript/typescript-darwin-x64@npm:7.0.2":
+  version: 7.0.2
+  resolution: "@typescript/typescript-darwin-x64@npm:7.0.2"
+  conditions: os=darwin & cpu=x64
+  languageName: node
+  linkType: hard
+
+"@typescript/typescript-freebsd-arm64@npm:7.0.2":
+  version: 7.0.2
+  resolution: "@typescript/typescript-freebsd-arm64@npm:7.0.2"
+  conditions: os=freebsd & cpu=arm64
+  languageName: node
+  linkType: hard
+
+"@typescript/typescript-freebsd-x64@npm:7.0.2":
+  version: 7.0.2
+  resolution: "@typescript/typescript-freebsd-x64@npm:7.0.2"
+  conditions: os=freebsd & cpu=x64
+  languageName: node
+  linkType: hard
+
+"@typescript/typescript-linux-arm64@npm:7.0.2":
+  version: 7.0.2
+  resolution: "@typescript/typescript-linux-arm64@npm:7.0.2"
+  conditions: os=linux & cpu=arm64
+  languageName: node
+  linkType: hard
+
+"@typescript/typescript-linux-arm@npm:7.0.2":
+  version: 7.0.2
+  resolution: "@typescript/typescript-linux-arm@npm:7.0.2"
+  conditions: os=linux & cpu=arm
+  languageName: node
+  linkType: hard
+
+"@typescript/typescript-linux-loong64@npm:7.0.2":
+  version: 7.0.2
+  resolution: "@typescript/typescript-linux-loong64@npm:7.0.2"
+  conditions: os=linux & cpu=loong64
+  languageName: node
+  linkType: hard
+
+"@typescript/typescript-linux-mips64el@npm:7.0.2":
+  version: 7.0.2
+  resolution: "@typescript/typescript-linux-mips64el@npm:7.0.2"
+  conditions: os=linux & cpu=mips64el
+  languageName: node
+  linkType: hard
+
+"@typescript/typescript-linux-ppc64@npm:7.0.2":
+  version: 7.0.2
+  resolution: "@typescript/typescript-linux-ppc64@npm:7.0.2"
+  conditions: os=linux & cpu=ppc64
+  languageName: node
+  linkType: hard
+
+"@typescript/typescript-linux-riscv64@npm:7.0.2":
+  version: 7.0.2
+  resolution: "@typescript/typescript-linux-riscv64@npm:7.0.2"
+  conditions: os=linux & cpu=riscv64
+  languageName: node
+  linkType: hard
+
+"@typescript/typescript-linux-s390x@npm:7.0.2":
+  version: 7.0.2
+  resolution: "@typescript/typescript-linux-s390x@npm:7.0.2"
+  conditions: os=linux & cpu=s390x
+  languageName: node
+  linkType: hard
+
+"@typescript/typescript-linux-x64@npm:7.0.2":
+  version: 7.0.2
+  resolution: "@typescript/typescript-linux-x64@npm:7.0.2"
+  conditions: os=linux & cpu=x64
+  languageName: node
+  linkType: hard
+
+"@typescript/typescript-netbsd-arm64@npm:7.0.2":
+  version: 7.0.2
+  resolution: "@typescript/typescript-netbsd-arm64@npm:7.0.2"
+  conditions: os=netbsd & cpu=arm64
+  languageName: node
+  linkType: hard
+
+"@typescript/typescript-netbsd-x64@npm:7.0.2":
+  version: 7.0.2
+  resolution: "@typescript/typescript-netbsd-x64@npm:7.0.2"
+  conditions: os=netbsd & cpu=x64
+  languageName: node
+  linkType: hard
+
+"@typescript/typescript-openbsd-arm64@npm:7.0.2":
+  version: 7.0.2
+  resolution: "@typescript/typescript-openbsd-arm64@npm:7.0.2"
+  conditions: os=openbsd & cpu=arm64
+  languageName: node
+  linkType: hard
+
+"@typescript/typescript-openbsd-x64@npm:7.0.2":
+  version: 7.0.2
+  resolution: "@typescript/typescript-openbsd-x64@npm:7.0.2"
+  conditions: os=openbsd & cpu=x64
+  languageName: node
+  linkType: hard
+
+"@typescript/typescript-sunos-x64@npm:7.0.2":
+  version: 7.0.2
+  resolution: "@typescript/typescript-sunos-x64@npm:7.0.2"
+  conditions: os=sunos & cpu=x64
+  languageName: node
+  linkType: hard
+
+"@typescript/typescript-win32-arm64@npm:7.0.2":
+  version: 7.0.2
+  resolution: "@typescript/typescript-win32-arm64@npm:7.0.2"
+  conditions: os=win32 & cpu=arm64
+  languageName: node
+  linkType: hard
+
+"@typescript/typescript-win32-x64@npm:7.0.2":
+  version: 7.0.2
+  resolution: "@typescript/typescript-win32-x64@npm:7.0.2"
+  conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
 
@@ -1382,7 +1532,7 @@ __metadata:
     eslint-config-extraterm: 1.0.0
     eslint-plugin-unicorn: 42.0.0
     shx: ^0.3.4
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -1751,11 +1901,12 @@ __metadata:
   dependencies:
     "@extraterm/extraterm-extension-api": 0.15.0
     "@types/jest": 27.0.1
+    "@types/shelljs": 0.10.1
     esbuild: ^0.15.5
     jest: 27.5.1
-    shelljs: 0.8.5
+    shelljs: 0.10.0
     shx: ^0.3.4
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -1765,11 +1916,12 @@ __metadata:
   dependencies:
     "@extraterm/extraterm-extension-api": 0.15.0
     "@types/jest": 27.0.1
+    "@types/shelljs": 0.10.1
     esbuild: ^0.15.5
     jest: 27.5.1
-    shelljs: 0.8.5
+    shelljs: 0.10.0
     shx: ^0.3.4
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -2710,7 +2862,7 @@ __metadata:
     extraterm-uuid: 1.0.0
     qt-construct: 0.1.0
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -2861,7 +3013,7 @@ __metadata:
     "@extraterm/extraterm-extension-api": 0.15.0
     esbuild: ^0.15.5
     shx: ^0.3.4
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -2870,10 +3022,11 @@ __metadata:
   resolution: "copy-link@workspace:extensions/CopyLink"
   dependencies:
     "@extraterm/extraterm-extension-api": 0.15.0
+    "@types/shelljs": 0.10.1
     esbuild: ^0.15.5
-    shelljs: 0.8.5
+    shelljs: 0.10.0
     shx: ^0.3.4
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -3276,7 +3429,7 @@ __metadata:
     "@extraterm/extraterm-extension-api": 0.15.0
     esbuild: ^0.15.5
     shx: ^0.3.4
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -3319,7 +3472,7 @@ __metadata:
     eslint-plugin-unicorn: 42.0.0
     qt-construct: 0.1.0
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -4067,7 +4220,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"execa@npm:^5.0.0":
+"execa@npm:^5.0.0, execa@npm:^5.1.1":
   version: 5.1.1
   resolution: "execa@npm:5.1.1"
   dependencies:
@@ -4140,7 +4293,7 @@ __metadata:
     extraterm-boolean-expression-parser: 1.0.0
     jest: 27.5.1
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -4169,7 +4322,7 @@ __metadata:
     extraterm-unicode-utilities: 1.0.0
     jest: 27.5.1
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -4191,7 +4344,7 @@ __metadata:
     gl-matrix: 3.4.3
     jest: 27.5.1
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -4205,7 +4358,7 @@ __metadata:
     eslint-plugin-unicorn: 42.0.0
     jest: 27.5.1
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -4219,7 +4372,7 @@ __metadata:
     eslint-plugin-unicorn: 42.0.0
     jest: 27.5.1
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -4231,7 +4384,7 @@ __metadata:
     eslint-config-extraterm: 1.0.0
     eslint-plugin-unicorn: 42.0.0
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -4260,7 +4413,7 @@ __metadata:
     simple-statistics: ^6.0.0
     tslint: ^5.9.1
     tslint-config-standard: ^7.0.0
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -4274,7 +4427,7 @@ __metadata:
     eslint-plugin-unicorn: 42.0.0
     jest: 27.5.1
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -4286,7 +4439,7 @@ __metadata:
     eslint-config-extraterm: 1.0.0
     eslint-plugin-unicorn: 42.0.0
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -4299,7 +4452,7 @@ __metadata:
     eslint-config-extraterm: 1.0.0
     eslint-plugin-unicorn: 42.0.0
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -4316,7 +4469,7 @@ __metadata:
     jschardet: 1.4.1
     mime-types: ^2.1.21
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -4329,7 +4482,7 @@ __metadata:
     eslint-plugin-unicorn: 42.0.0
     jest: 27.5.1
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -4342,7 +4495,7 @@ __metadata:
     eslint-plugin-unicorn: 42.0.0
     jest: 27.5.1
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -4355,7 +4508,7 @@ __metadata:
     eslint-config-extraterm: 1.0.0
     eslint-plugin-unicorn: 42.0.0
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -4367,7 +4520,7 @@ __metadata:
     eslint-config-extraterm: 1.0.0
     eslint-plugin-unicorn: 42.0.0
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -4381,7 +4534,7 @@ __metadata:
     eslint-plugin-unicorn: 42.0.0
     jest: 27.5.1
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -4393,7 +4546,7 @@ __metadata:
     eslint-config-extraterm: 1.0.0
     eslint-plugin-unicorn: 42.0.0
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -4403,6 +4556,7 @@ __metadata:
   dependencies:
     "@nodegui/nodegui": 0.74.0
     "@nodegui/qode": 18.12.1
+    "@types/shelljs": 0.10.1
     "@yarnpkg/parsers": 2.5.0-rc.7
     commander: ^9.4.0
     extraterm-uuid: 1.0.0
@@ -4415,7 +4569,7 @@ __metadata:
     readdirp: 3.6.0
     shelljs: ^0.8.5
     shx: ^0.3.4
-    typescript: 5.2.2
+    typescript: 7.0.2
     wsrun: 5.2.0
   languageName: unknown
   linkType: soft
@@ -4434,7 +4588,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fast-glob@npm:^3.2.2, fast-glob@npm:^3.2.9, fast-glob@npm:^3.3.0":
+"fast-glob@npm:^3.2.2, fast-glob@npm:^3.2.9, fast-glob@npm:^3.3.0, fast-glob@npm:^3.3.2":
   version: 3.3.3
   resolution: "fast-glob@npm:3.3.3"
   dependencies:
@@ -4655,7 +4809,7 @@ __metadata:
     extraterm-unicode-utilities: 1.0.0
     qt-construct: 0.1.0
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -5404,7 +5558,7 @@ __metadata:
     eslint-plugin-unicorn: 42.0.0
     qt-construct: 0.1.0
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -5522,11 +5676,12 @@ __metadata:
   resolution: "insert-emoji@workspace:extensions/InsertEmoji"
   dependencies:
     "@extraterm/extraterm-extension-api": 0.15.0
+    "@types/shelljs": 0.10.1
     download-cli: ^1.1.1
     esbuild: ^0.15.5
-    shelljs: 0.8.5
+    shelljs: 0.10.0
     shx: ^0.3.4
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -5974,7 +6129,7 @@ __metadata:
     jest: 27.5.1
     plist: 3.0.5
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -6987,6 +7142,7 @@ __metadata:
     "@types/mime": ^2.0.0
     "@types/node": ^24.12.0
     "@types/opentype.js": ^1.3.3
+    "@types/shelljs": 0.10.1
     "@types/source-map-support": 0.2.28
     "@types/utf8": 2.1.5
     color-convert: 3.1.3
@@ -7029,7 +7185,7 @@ __metadata:
     opentype.js: ^1.3.1
     performance-now: 2.1.0
     qt-construct: 0.1.0
-    shelljs: 0.8.5
+    shelljs: 0.10.0
     shx: ^0.3.2
     smart-buffer: 4.0.2
     source-map-support: ^0.5.21
@@ -7037,7 +7193,7 @@ __metadata:
     term-api-lineimpl: 1.0.0
     text-term-api: 1.0.0
     text-term-api-lineimpl: 1.0.0
-    typescript: 5.2.2
+    typescript: 7.0.2
     utf8: 2.1.2
     webfont: ^11.2.26
   languageName: unknown
@@ -7956,10 +8112,11 @@ __metadata:
   resolution: "open-link@workspace:extensions/OpenLink"
   dependencies:
     "@extraterm/extraterm-extension-api": 0.15.0
+    "@types/shelljs": 0.10.1
     esbuild: ^0.15.5
-    shelljs: 0.8.5
+    shelljs: 0.10.0
     shx: ^0.3.4
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -8629,7 +8786,7 @@ __metadata:
     extraterm-event-emitter: 1.0.0
     lodash-es: 4.18.1
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -8648,7 +8805,7 @@ __metadata:
     fs-extra: ^5.0.0
     lodash-es: 4.18.1
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -8697,11 +8854,12 @@ __metadata:
   resolution: "qt-construct@workspace:packages/qt-construct"
   dependencies:
     "@nodegui/nodegui": 0.74.0
+    "@types/shelljs": 0.10.1
     eslint: 8.53.0
     eslint-config-extraterm: 1.0.0
     eslint-plugin-unicorn: 42.0.0
-    shelljs: 0.8.5
-    typescript: 5.2.2
+    shelljs: 0.10.0
+    typescript: 7.0.2
   peerDependencies:
     "@nodegui/nodegui": 0.74.0
   languageName: unknown
@@ -9131,7 +9289,7 @@ __metadata:
     gl-matrix: 3.4.3
     qt-construct: 0.1.0
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -9243,7 +9401,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"shelljs@npm:0.8.5, shelljs@npm:^0.8.5":
+"shelljs@npm:0.10.0":
+  version: 0.10.0
+  resolution: "shelljs@npm:0.10.0"
+  dependencies:
+    execa: ^5.1.1
+    fast-glob: ^3.3.2
+  checksum: 766e42ea10e616e6af2bb2382e514c9df9e24d8176f1d481b974f0f18d9d30ab5eb618d16c8f147c4d66cc5500e492d047453edaafee7b394ce20cea52543415
+  languageName: node
+  linkType: hard
+
+"shelljs@npm:^0.8.5":
   version: 0.8.5
   resolution: "shelljs@npm:0.8.5"
   dependencies:
@@ -9489,7 +9657,7 @@ __metadata:
     extraterm-uuid: 1.0.0
     qt-construct: 0.1.0
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -9514,7 +9682,7 @@ __metadata:
     node-pty: 1.1.0
     shx: ^0.3.2
     ssh2: 1.17.0
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -9534,7 +9702,7 @@ __metadata:
     lodash-es: 4.18.1
     qt-construct: 0.1.0
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -10007,7 +10175,7 @@ __metadata:
     shx: ^0.3.2
     term-api: 1.0.0
     text-term-api-lineimpl: 1.0.0
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -10023,7 +10191,7 @@ __metadata:
     extraterm-event-emitter: 1.0.0
     shx: ^0.3.2
     text-term-api: 1.0.0
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -10052,7 +10220,7 @@ __metadata:
     jest: 27.5.1
     qt-construct: 0.1.0
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -10089,7 +10257,7 @@ __metadata:
     jest: 27.5.1
     shx: ^0.3.2
     text-term-api: 1.0.0
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -10103,7 +10271,7 @@ __metadata:
     extraterm-char-cell-line: 1.0.0
     extraterm-event-emitter: 1.0.0
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -10170,7 +10338,7 @@ __metadata:
     eslint-plugin-unicorn: 42.0.0
     qt-construct: 0.1.0
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -10180,12 +10348,13 @@ __metadata:
   dependencies:
     "@extraterm/extraterm-extension-api": 0.15.0
     "@types/jest": 27.0.1
+    "@types/shelljs": 0.10.1
     download-cli: ^1.1.1
     esbuild: ^0.15.5
     jest: 27.5.1
-    shelljs: 0.8.5
+    shelljs: 0.10.0
     shx: ^0.3.4
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -10519,23 +10688,145 @@ __metadata:
   languageName: node
   linkType: hard
 
-"typescript@npm:5.2.2":
-  version: 5.2.2
-  resolution: "typescript@npm:5.2.2"
+"typescript@npm:7.0.2":
+  version: 7.0.2
+  resolution: "typescript@npm:7.0.2"
+  dependencies:
+    "@typescript/typescript-aix-ppc64": 7.0.2
+    "@typescript/typescript-darwin-arm64": 7.0.2
+    "@typescript/typescript-darwin-x64": 7.0.2
+    "@typescript/typescript-freebsd-arm64": 7.0.2
+    "@typescript/typescript-freebsd-x64": 7.0.2
+    "@typescript/typescript-linux-arm": 7.0.2
+    "@typescript/typescript-linux-arm64": 7.0.2
+    "@typescript/typescript-linux-loong64": 7.0.2
+    "@typescript/typescript-linux-mips64el": 7.0.2
+    "@typescript/typescript-linux-ppc64": 7.0.2
+    "@typescript/typescript-linux-riscv64": 7.0.2
+    "@typescript/typescript-linux-s390x": 7.0.2
+    "@typescript/typescript-linux-x64": 7.0.2
+    "@typescript/typescript-netbsd-arm64": 7.0.2
+    "@typescript/typescript-netbsd-x64": 7.0.2
+    "@typescript/typescript-openbsd-arm64": 7.0.2
+    "@typescript/typescript-openbsd-x64": 7.0.2
+    "@typescript/typescript-sunos-x64": 7.0.2
+    "@typescript/typescript-win32-arm64": 7.0.2
+    "@typescript/typescript-win32-x64": 7.0.2
+  dependenciesMeta:
+    "@typescript/typescript-aix-ppc64":
+      optional: true
+    "@typescript/typescript-darwin-arm64":
+      optional: true
+    "@typescript/typescript-darwin-x64":
+      optional: true
+    "@typescript/typescript-freebsd-arm64":
+      optional: true
+    "@typescript/typescript-freebsd-x64":
+      optional: true
+    "@typescript/typescript-linux-arm":
+      optional: true
+    "@typescript/typescript-linux-arm64":
+      optional: true
+    "@typescript/typescript-linux-loong64":
+      optional: true
+    "@typescript/typescript-linux-mips64el":
+      optional: true
+    "@typescript/typescript-linux-ppc64":
+      optional: true
+    "@typescript/typescript-linux-riscv64":
+      optional: true
+    "@typescript/typescript-linux-s390x":
+      optional: true
+    "@typescript/typescript-linux-x64":
+      optional: true
+    "@typescript/typescript-netbsd-arm64":
+      optional: true
+    "@typescript/typescript-netbsd-x64":
+      optional: true
+    "@typescript/typescript-openbsd-arm64":
+      optional: true
+    "@typescript/typescript-openbsd-x64":
+      optional: true
+    "@typescript/typescript-sunos-x64":
+      optional: true
+    "@typescript/typescript-win32-arm64":
+      optional: true
+    "@typescript/typescript-win32-x64":
+      optional: true
   bin:
     tsc: bin/tsc
-    tsserver: bin/tsserver
-  checksum: 7912821dac4d962d315c36800fe387cdc0a6298dba7ec171b350b4a6e988b51d7b8f051317786db1094bd7431d526b648aba7da8236607febb26cf5b871d2d3c
+  checksum: ca080a72699001d8c636cf78289bae3dfbd67e60a75dbbdb03d36f9529da65653eca7a61d925b850029e1128a87aa2bae900331163bcff6d401e7ec213398c38
   languageName: node
   linkType: hard
 
-"typescript@patch:typescript@npm%3A5.2.2#~builtin<compat/typescript>":
-  version: 5.2.2
-  resolution: "typescript@patch:typescript@npm%3A5.2.2#~builtin<compat/typescript>::version=5.2.2&hash=7ad353"
+"typescript@patch:typescript@npm%3A7.0.2#~builtin<compat/typescript>":
+  version: 7.0.2
+  resolution: "typescript@patch:typescript@npm%3A7.0.2#~builtin<compat/typescript>::version=7.0.2&hash=7ad353"
+  dependencies:
+    "@typescript/typescript-aix-ppc64": 7.0.2
+    "@typescript/typescript-darwin-arm64": 7.0.2
+    "@typescript/typescript-darwin-x64": 7.0.2
+    "@typescript/typescript-freebsd-arm64": 7.0.2
+    "@typescript/typescript-freebsd-x64": 7.0.2
+    "@typescript/typescript-linux-arm": 7.0.2
+    "@typescript/typescript-linux-arm64": 7.0.2
+    "@typescript/typescript-linux-loong64": 7.0.2
+    "@typescript/typescript-linux-mips64el": 7.0.2
+    "@typescript/typescript-linux-ppc64": 7.0.2
+    "@typescript/typescript-linux-riscv64": 7.0.2
+    "@typescript/typescript-linux-s390x": 7.0.2
+    "@typescript/typescript-linux-x64": 7.0.2
+    "@typescript/typescript-netbsd-arm64": 7.0.2
+    "@typescript/typescript-netbsd-x64": 7.0.2
+    "@typescript/typescript-openbsd-arm64": 7.0.2
+    "@typescript/typescript-openbsd-x64": 7.0.2
+    "@typescript/typescript-sunos-x64": 7.0.2
+    "@typescript/typescript-win32-arm64": 7.0.2
+    "@typescript/typescript-win32-x64": 7.0.2
+  dependenciesMeta:
+    "@typescript/typescript-aix-ppc64":
+      optional: true
+    "@typescript/typescript-darwin-arm64":
+      optional: true
+    "@typescript/typescript-darwin-x64":
+      optional: true
+    "@typescript/typescript-freebsd-arm64":
+      optional: true
+    "@typescript/typescript-freebsd-x64":
+      optional: true
+    "@typescript/typescript-linux-arm":
+      optional: true
+    "@typescript/typescript-linux-arm64":
+      optional: true
+    "@typescript/typescript-linux-loong64":
+      optional: true
+    "@typescript/typescript-linux-mips64el":
+      optional: true
+    "@typescript/typescript-linux-ppc64":
+      optional: true
+    "@typescript/typescript-linux-riscv64":
+      optional: true
+    "@typescript/typescript-linux-s390x":
+      optional: true
+    "@typescript/typescript-linux-x64":
+      optional: true
+    "@typescript/typescript-netbsd-arm64":
+      optional: true
+    "@typescript/typescript-netbsd-x64":
+      optional: true
+    "@typescript/typescript-openbsd-arm64":
+      optional: true
+    "@typescript/typescript-openbsd-x64":
+      optional: true
+    "@typescript/typescript-sunos-x64":
+      optional: true
+    "@typescript/typescript-win32-arm64":
+      optional: true
+    "@typescript/typescript-win32-x64":
+      optional: true
   bin:
     tsc: bin/tsc
-    tsserver: bin/tsserver
-  checksum: 07106822b4305de3f22835cbba949a2b35451cad50888759b6818421290ff95d522b38ef7919e70fb381c5fe9c1c643d7dea22c8b31652a717ddbd57b7f4d554
+  checksum: 5c0a23465ede99b22705875cd39ef46504c73b643878226e80ec7ecd3ef8f805f92bd6c6a64e20e40ba92d48fb6168d17ce98518a1e5f244254e77b06afb54f0
   languageName: node
   linkType: hard
 
@@ -10633,7 +10924,7 @@ __metadata:
     node-gyp: ^8.3.0
     node-pty: 1.1.0
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -10653,7 +10944,7 @@ __metadata:
     lodash-es: 4.18.1
     qt-construct: 0.1.0
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -10698,7 +10989,7 @@ __metadata:
     eslint-plugin-unicorn: 42.0.0
     semver-compare: ^1.0.0
     shx: ^0.3.4
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -11038,7 +11329,7 @@ __metadata:
     node-pty: 1.1.0
     pid-cwd: ^1.2.0
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 
@@ -11056,7 +11347,7 @@ __metadata:
     fs-extra: ^5.0.0
     qt-construct: 0.1.0
     shx: ^0.3.2
-    typescript: 5.2.2
+    typescript: 7.0.2
   languageName: unknown
   linkType: soft
 

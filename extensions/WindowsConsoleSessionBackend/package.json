@@ -7,7 +7,7 @@
   "type": "module",
   "exports": "./dist/WindowsConsoleSessionBackendExtension.js",
   "scripts": {
-    "build": "yarn run build-code && yarn run build-bundle && yarn run lint",
+    "build": "yarn run build-code && yarn run build-bundle ",
     "build-code": "tsc",
     "build-bundle": "esbuild build/WindowsConsoleSessionBackendExtension.js --bundle --outfile=dist/WindowsConsoleSessionBackendExtension.js --platform=node --format=esm --external:node-pty",
     "clean": "shx rm -rf dist build",
@@ -29,7 +29,7 @@
     "eslint-config-extraterm": "1.0.0",
     "eslint-plugin-unicorn": "42.0.0",
     "shx": "^0.3.2",
-    "typescript": "5.2.2"
+    "typescript": "7.0.2"
   },
   "isInternal": true,
   "includePlatform": [

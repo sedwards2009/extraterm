@@ -12,20 +12,20 @@ export function activate(context: ExtensionContext): any {
   log = context.logger;
 
   const commands = context.commands;
-  commands.registerCommand("inject-shell-integration:injectBashIntegration", () => {
-    const terminal = context.window.activeTerminal;
+  commands.registerCommand("inject-shell-integration:injectBashIntegration", async (): Promise<void> => {
+    const terminal = context.activeTerminal;
     const scriptCommands = new BashScriptBuilder(terminal.extratermCookieName, terminal.extratermCookieValue).build();
     executeScriptCommands(terminal, scriptCommands);
   });
 
-  commands.registerCommand("inject-shell-integration:injectFishIntegration", () => {
-    const terminal = context.window.activeTerminal;
+  commands.registerCommand("inject-shell-integration:injectFishIntegration", async (): Promise<void> => {
+    const terminal = context.activeTerminal;
     const scriptCommands = new FishScriptBuilder(terminal.extratermCookieName, terminal.extratermCookieValue).build();
     executeScriptCommands(terminal, scriptCommands);
   });
 
-  commands.registerCommand("inject-shell-integration:injectZshIntegration", () => {
-    const terminal = context.window.activeTerminal;
+  commands.registerCommand("inject-shell-integration:injectZshIntegration", async (): Promise<void> => {
+    const terminal = context.activeTerminal;
     const scriptCommands = new ZshScriptBuilder(terminal.extratermCookieName, terminal.extratermCookieValue).build();
     executeScriptCommands(terminal, scriptCommands);
   });

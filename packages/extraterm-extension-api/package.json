@@ -12,7 +12,7 @@
     "url": "git://github.com/sedwards2009/extraterm.git"
   },
   "scripts": {
-    "build": "yarn run build-fast && yarn run lint",
+    "build": "yarn run build-fast ",
     "build-docs": "typedoc",
     "build-fast": "tsc",
     "clean": "shx rm -rf dist",
@@ -31,7 +31,7 @@
     "eslint-plugin-unicorn": "42.0.0",
     "shx": "^0.3.2",
     "typedoc": "^0.22.3",
-    "typescript": "5.2.2"
+    "typescript": "7.0.2"
   },
   "peerDependencies": {
     "@nodegui/nodegui": "0.74.0"

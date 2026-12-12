@@ -35,9 +35,10 @@
   },
   "devDependencies": {
     "@extraterm/extraterm-extension-api": "0.15.0",
+    "@types/shelljs": "0.10.1",
     "esbuild": "^0.15.5",
-    "shelljs": "0.8.5",
+    "shelljs": "0.10.0",
     "shx": "^0.3.4",
-    "typescript": "5.2.2"
+    "typescript": "7.0.2"
   }
 }

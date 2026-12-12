@@ -32,8 +32,8 @@ const terminalToTemplateMap = new WeakMap<Terminal, TitleData>();
 
 export function activate(context: ExtensionContext): any {
   log = context.logger;
-  context.commands.registerCommand("terminal-title:editTitle", commandEditTabTitle.bind(null, context));
-  context.commands.registerCommand("terminal-title:editWindowTitle", commandEditWindowTitle.bind(null, context));
+  context.commands.registerCommand("terminal-title:editTitle", async () => { commandEditTabTitle(context); });
+  context.commands.registerCommand("terminal-title:editWindowTitle", async () => { commandEditWindowTitle(context); });
 
   context.windows.registerTabTitleWidget("title", tabTitleWidgetFactory);
   context.sessions.registerSessionSettingsEditor("title",
